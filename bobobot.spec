@@ -3,7 +3,7 @@
 Summary:	Mario-like game
 Name:		bobobot
 Version:	0
-Release:	16.%{preview}.9
+Release:	16.%{preview}.10
 Source0:	ftp://ftp.sonic.net/pub/users/nbs/unix/x/bobobot/bobobot-preview3.tar.bz2
 Url:		https://newbreedsoftware.com/bobobot/
 License:	GPLv2+
