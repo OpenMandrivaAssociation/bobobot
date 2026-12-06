@@ -22,8 +22,8 @@ robo-monkey. It's played with the keyboard, or optionally with a joystick
 
 %prep
 %setup -q -n %{name}-preview3
-%patch0 -p1
-%patch2 -p1 -z .pix
+%patch 0 -p1
+%patch 2 -p1 -z .pix
 
 # beurk
 chmod +x mods/unused
